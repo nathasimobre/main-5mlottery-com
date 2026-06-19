@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nathasimobre.github.io/main-5mlottery-com/sitemap.xml
